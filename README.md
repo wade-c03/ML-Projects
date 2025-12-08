@@ -21,7 +21,7 @@ This project showcases data cleaning, feature engineering, model development, hy
 
 ### 1. Data Exploration and Cleaning
 - Converted and sorted game dates.  
-- Created contextual features: home/away, rest days, back‑to‑back indicator, game number in season.  
+- Created contextual features: home/away, rest days, back‑to‑back indicator, game number in season, and the opponent.  
 - Engineered efficiency metrics: FG%, FT%, True Shooting %, usage proxy.  
 - Built rolling averages and standard deviations (3, 5, 10 games) to capture form and consistency.  
 - Defined possessions and PPP and cleaned invalid values.  
