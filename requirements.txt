@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+xgboost
+scipy
+joblib
+nba_api
+tqdm
+python-dateutil
+requests
+jupyter
