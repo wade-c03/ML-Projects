@@ -17,7 +17,7 @@ This project showcases data cleaning, feature engineering, model development, hy
 
 ---
 
-## 🔎 Methodology Overview
+## Methodology Overview
 
 ### 1. Data Exploration and Cleaning
 - Converted and sorted game dates.  
