@@ -33,7 +33,7 @@ This project showcases data cleaning, feature engineering, model development, hy
 ---
 
 ### 2. Model Development
-We implemented three families of models to predict both **Points Per Possession (PPP)** and **Points per Game (PTS)**:
+I implemented three families of models to predict both **Points Per Possession (PPP)** and **Points per Game (PTS)**:
 
 - **Baseline: Ridge Regression**  
   - Chosen for interpretability and as a linear benchmark.  
@@ -141,7 +141,7 @@ Here you can see the comparisons in how the results got better through the tight
 
 ### What I Did
 1. I cleaned the data and added context features like rest days, home/away, and game number.  
-2. I engineered efficiency metrics such as FG%, FT%, True Shooting %, and usage proxy.  
+2. I also engineered efficiency metrics such as FG%, FT%, True Shooting %, and usage proxy.  
 3. I created rolling averages and volatility measures over 3, 5, and 10 games to capture form.  
 4. I tuned Random Forest and Gradient Boosting with GridSearchCV and added XGBoost for comparison.  
 5. I evaluated all models with MAE, RMSE, and R², and visualized actual vs. predicted values and residual distributions.  
@@ -161,7 +161,7 @@ I transformed weak baselines (R² ≈ 0.10 for PPP, 0.38 for Points) into strong
 
 ## How to Run
 
-## 📂 Repository
+## Repository
 
 This project is hosted on GitHub:  
 [ML-Projects](https://github.com/wade-c03/ML-Projects.git)
